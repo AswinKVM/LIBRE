@@ -28,7 +28,7 @@ jobs:
       - name: Add Linux platform files (if missing)
         run: |
           if [ ! -d "linux" ]; then
-            flutter create --platforms=linux .
+            flutter create --platforms=linux --project-name sugardash .
           fi
 
       - name: Get dependencies
